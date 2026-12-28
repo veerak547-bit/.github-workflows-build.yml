@@ -105,7 +105,9 @@ class _ChatHomeState extends State<ChatHome> {
 
   // Replace with your backend URL. Keep provider secrets on the server.
   final AiProvider online = OnlineAiProvider(
-    Uri.parse('https://YOUR_BACKEND_DOMAIN/v1/chat'),
+   final AiProvider online = OnlineAiProvider(
+  Uri.parse('https://solitary-lab-5d76.kumar9698452.workers.dev'),
+); ,
   );
   final AiProvider offline = OfflineAiProvider();
 
