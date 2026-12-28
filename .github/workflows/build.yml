@@ -34,22 +34,7 @@ jobs:
           if [ -f main.dart ]; then
             cp main.dart lib/main.dart
           fi
-
       - run: flutter pub get
-
-      - name: Force compileSdk 36 for all plugins
-        run: |
-          cat >> android/build.gradle.kts <<'EOF'
-
-          subprojects {
-              afterEvaluate {
-                  extensions.findByName("android")?.let { ext ->
-                      (ext as com.android.build.gradle.BaseExtension).compileSdkVersion(36)
-                  }
-              }
-          }
-          EOF
-
       - name: Build APK
         run: flutter build apk --release
 
