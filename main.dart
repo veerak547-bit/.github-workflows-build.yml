@@ -79,7 +79,7 @@ class OnlineAiProvider implements AiProvider {
       throw Exception('Invalid server response');
     }
 
-    final answer = decoded['answer'];
+    final answer = decoded['reply'];
 
     if (answer is! String || answer.trim().isEmpty) {
       throw Exception('AI answer is empty or invalid');
